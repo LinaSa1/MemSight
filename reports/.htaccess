@@ -1,0 +1,5 @@
+# Reports are downloaded via PHP after auth — block direct listing
+Options -Indexes
+<FilesMatch "\.(php|phtml)$">
+    Require all denied
+</FilesMatch>

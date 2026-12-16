@@ -1,0 +1,17 @@
+uploads/*
+!uploads/.htaccess
+reports/*
+!reports/.htaccess
+ml_assets/
+__pycache__/
+*.pyc
+.env
+_report_extract.txt
+_notebook_extract.txt
+reports/_cookies.txt
+reports/_curl_out.html
+reports/_test_*
+
+# Exclude local credentials and database dump
+/معلومات تسجيل الدخول.txt
+/memsight.sql

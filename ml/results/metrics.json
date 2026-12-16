@@ -1,0 +1,28 @@
+{
+  "binary_classes": [
+    "Benign",
+    "Malware"
+  ],
+  "type_classes": [
+    "Ransomware",
+    "Spyware",
+    "Trojan"
+  ],
+  "n_features": 52,
+  "binary_metrics": {
+    "accuracy": 0.9942,
+    "precision": 0.9942,
+    "recall": 0.9942,
+    "f1_score": 0.9942
+  },
+  "type_metrics": {
+    "accuracy": 0.7472,
+    "precision": 0.7475,
+    "recall": 0.7472,
+    "f1_score": 0.7472
+  },
+  "model": "RandomForestClassifier",
+  "dataset": "CIC-MalMem-2022",
+  "split": "stratified_80_20_for_evaluation_full_fit_for_deployment",
+  "note": "Group-based fold can exclude Benign entirely; stratified split used for valid metrics."
+}
